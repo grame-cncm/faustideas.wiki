@@ -1,1 +1,1 @@
-## Google Summer of Code possible projects wiki 
+## Google Summer of Code projects wiki 
