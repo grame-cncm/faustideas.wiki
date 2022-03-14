@@ -5,7 +5,7 @@
 
 Christoph Hart for the [Integration in HISE](https://github.com/grame-cncm/faustideas/blob/master/README.md#integration-in-hise) project
 
-Daniel Watz for [PluginGuiMagic architecture](https://github.com/grame-cncm/faustideas/blob/master/README.md#pluginguimagic-architecture)
+Daniel Watz for [PluginGuiMagic architecture](https://github.com/grame-cncm/faustideas/blob/master/README.md#pluginguimagic-architecture) project
 
 ### Help
 
