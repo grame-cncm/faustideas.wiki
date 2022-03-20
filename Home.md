@@ -9,4 +9,4 @@ Daniel Watz for [PluginGuiMagic architecture](https://github.com/grame-cncm/faus
 
 ### Help
 
-Paul Walker (@baconp on Discord on [Support for CLAP format](https://github.com/grame-cncm/faustideas/blob/master/README.md#support-for-clap-format), [Integration in Surge](https://github.com/grame-cncm/faustideas/blob/master/README.md#integration-in-surge) and [Integration in Bespoke](https://github.com/grame-cncm/faustideas/blob/master/README.md#integration-in-bespoke)
+Paul Walker (@baconpaul on Discord) on [Support for CLAP format](https://github.com/grame-cncm/faustideas/blob/master/README.md#support-for-clap-format), [Integration in Surge](https://github.com/grame-cncm/faustideas/blob/master/README.md#integration-in-surge) and [Integration in Bespoke](https://github.com/grame-cncm/faustideas/blob/master/README.md#integration-in-bespoke)
